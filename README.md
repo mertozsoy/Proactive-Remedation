@@ -119,6 +119,12 @@ Folder names are prefixed by what the package **does**, so related packages sort
 |---|---|
 | [`Remediate-TeamsCache`](./Remediate-TeamsCache) | Clear the new Microsoft Teams cache of the signed-in user when it grows past a size threshold. |
 
+### Network and VPN
+
+| Folder | Purpose |
+|---|---|
+| [`Remove-StaleProxySettings`](./Remove-StaleProxySettings) | Remove explicitly retired default WinHTTP and saved WinINET proxy settings after approval. |
+
 ### Inventory & reporting (detection-only)
 
 | Folder | Purpose |
