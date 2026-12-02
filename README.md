@@ -125,6 +125,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | Folder | Purpose |
 |---|---|
 | [`Remove-StaleProxySettings`](./Remove-StaleProxySettings) | Remove explicitly retired default WinHTTP and saved WinINET proxy settings after approval. |
+| [`Disable-Wpad`](./Disable-Wpad) | Disable WinHTTP WPAD auto-discovery without disabling its service. |
 
 ### Inventory & reporting (detection-only)
 
