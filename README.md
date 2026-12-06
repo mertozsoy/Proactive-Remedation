@@ -105,6 +105,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | Folder | Purpose |
 |---|---|
 | [`Enable-RestartNotifications`](./Enable-RestartNotifications) | Turn on the pending restart notification toggle for Windows Update on existing devices. |
+| [`Remove-DuplicateProfileEntries`](./Remove-DuplicateProfileEntries) | Detect duplicate ProfileList entries and remove approved duplicates after backup and safety checks. |
 
 ### User experience
 
