@@ -84,6 +84,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | [`Repair-CameraDriverRollback`](./Repair-CameraDriverRollback) | Roll back a known bad camera driver and verify the approved version. |
 | [`Remove-ExpiredPersonalCertificates`](./Remove-ExpiredPersonalCertificates) | Back up and remove approved expired personal-store certificates while retaining private keys. |
 | [`Remove-BlocklistedRootCAs`](./Remove-BlocklistedRootCAs) | Back up and remove explicitly blocklisted unmanaged machine root certificates. |
+| [`Repair-TaskCache`](./Repair-TaskCache) | Remove approved orphaned TaskCache records after backup and verify task enumeration. |
 
 ### Intune agent and device health
 
