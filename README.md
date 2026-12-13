@@ -128,6 +128,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | Folder | Purpose |
 |---|---|
 | [`Remediate-TeamsCache`](./Remediate-TeamsCache) | Clear the new Microsoft Teams cache of the signed-in user when it grows past a size threshold. |
+| [`Remediate-OutlookAutodiscover`](./Remediate-OutlookAutodiscover) | Sets the Outlook Autodiscover DWORDs so hybrid clients stop using the root domain and the Microsoft 365 endpoint. |
 
 ### Network and VPN
 
