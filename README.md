@@ -90,6 +90,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | [`Repair-BluetoothSupportService`](./Repair-BluetoothSupportService) | Start the Bluetooth Support Service and restore its manual startup type when it is stopped or disabled. |
 | [`Disable-DeviceCoInstallers`](./Disable-DeviceCoInstallers) | Detect and optionally disable device co-installers. |
 | [`Remove-PlaintextAutoLogonPassword`](./Remove-PlaintextAutoLogonPassword) | Detect and remove the plaintext Winlogon AutoLogon password after approval. |
+| [`Disable-MdnsResponder`](./Disable-MdnsResponder) | Block inbound and outbound mDNS traffic with verified Windows Firewall rules. |
 
 ### Intune agent and device health
 
