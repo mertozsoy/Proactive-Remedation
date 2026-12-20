@@ -91,6 +91,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | [`Disable-DeviceCoInstallers`](./Disable-DeviceCoInstallers) | Detect and optionally disable device co-installers. |
 | [`Remove-PlaintextAutoLogonPassword`](./Remove-PlaintextAutoLogonPassword) | Detect and remove the plaintext Winlogon AutoLogon password after approval. |
 | [`Disable-MdnsResponder`](./Disable-MdnsResponder) | Block inbound and outbound mDNS traffic with verified Windows Firewall rules. |
+| [`Enable-LsaProtection`](./Enable-LsaProtection) | Enable missing or disabled LSA protection configuration without adding a UEFI lock. |
 
 ### Intune agent and device health
 
