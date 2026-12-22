@@ -92,6 +92,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | [`Remove-PlaintextAutoLogonPassword`](./Remove-PlaintextAutoLogonPassword) | Detect and remove the plaintext Winlogon AutoLogon password after approval. |
 | [`Disable-MdnsResponder`](./Disable-MdnsResponder) | Block inbound and outbound mDNS traffic with verified Windows Firewall rules. |
 | [`Enable-LsaProtection`](./Enable-LsaProtection) | Enable missing or disabled LSA protection configuration without adding a UEFI lock. |
+| [`Disable-WDigestCredentialCaching`](./Disable-WDigestCredentialCaching) | Disables WDigest plaintext credential caching by setting UseLogonCredential to 0 and verifies the value. |
 
 ### Intune agent and device health
 
