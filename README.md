@@ -129,6 +129,12 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | [`Repair-HttpsProtocolAssociation`](./Repair-HttpsProtocolAssociation) | Repair http and https protocol associations that point to a missing handler. |
 | [`Remediate-PublicDesktopAcl`](./Remediate-PublicDesktopAcl) | Grants the built-in Users group delete rights on the Public Desktop folder so users can remove icons that installers leave behind. |
 
+### Disk cleanup
+
+| Folder | Purpose |
+|---|---|
+| [`Remove-CbsLogFiles`](./Remove-CbsLogFiles) | Removes old CbsPersist log files from C:\Windows\Logs\CBS when the folder grows large enough to fill the system disk. |
+
 ### Office and Teams
 
 | Folder | Purpose |
