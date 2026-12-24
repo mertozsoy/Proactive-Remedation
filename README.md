@@ -152,6 +152,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | [`Remove-StaleProxySettings`](./Remove-StaleProxySettings) | Remove explicitly retired default WinHTTP and saved WinINET proxy settings after approval. |
 | [`Disable-Wpad`](./Disable-Wpad) | Disable WinHTTP WPAD auto-discovery without disabling its service. |
 | [`Repair-AovpnDeviceTunnel`](./Repair-AovpnDeviceTunnel) | Recreate a missing script-owned Always On VPN device tunnel from approved ProfileXML. |
+| [`Repair-ZscalerClientConnector`](./Repair-ZscalerClientConnector) | Start the Zscaler Client Connector service and restore its automatic startup type when it is stopped or disabled. |
 
 ### Inventory & reporting (detection-only)
 
