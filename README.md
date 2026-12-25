@@ -134,6 +134,7 @@ Folder names are prefixed by what the package **does**, so related packages sort
 | Folder | Purpose |
 |---|---|
 | [`Remove-CbsLogFiles`](./Remove-CbsLogFiles) | Removes old CbsPersist log files from C:\Windows\Logs\CBS when the folder grows large enough to fill the system disk. |
+| [`Disable-DesktopHibernation`](./Disable-DesktopHibernation) | Removes or shrinks the unused hiberfil.sys file on desktop devices to free disk space. |
 
 ### Office and Teams
 
